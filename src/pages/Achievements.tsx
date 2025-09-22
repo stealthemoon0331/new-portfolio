@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
 import { useLanguage } from '../contexts/LanguageContext'
 import { loadPortfolioData, getLocalizedText, getLocalizedArray } from '../utils/dataLoader'
-import { Award, Calendar, ExternalLink, Star, BookOpen, Mic, Github } from 'lucide-react'
+import { Award, Calendar, ExternalLink, Star } from 'lucide-react'
 
 const Achievements: React.FC = () => {
   const { language } = useLanguage()

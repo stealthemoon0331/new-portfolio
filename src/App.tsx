@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { Toaster } from 'react-hot-toast'
 
 // Components
@@ -10,8 +10,6 @@ import Projects from './pages/Projects'
 import Skills from './pages/Skills'
 import Achievements from './pages/Achievements'
 import Testimonials from './pages/Testimonials'
-import Blog from './pages/Blog'
-import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
 import Footer from './components/Footer'
 

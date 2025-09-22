@@ -11,8 +11,6 @@ import {
   Clock,
   Github,
   Linkedin,
-  Twitter,
-  Instagram,
   Send,
   CheckCircle,
   ChevronDown

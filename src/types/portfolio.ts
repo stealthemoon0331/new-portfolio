@@ -119,7 +119,7 @@ export interface Photo {
   description: string
   japanese_description: string
   image_url: string
-  japanese_image_url: string
+  japanese_image_url?: string
   thumbnail_url: string
   location: string
   japanese_location: string

@@ -11,7 +11,6 @@ import {
   X, 
   Calendar, 
   Clock, 
-  Tag,
   Award,
   Lightbulb,
   CheckCircle

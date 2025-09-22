@@ -300,7 +300,7 @@ const Gallery: React.FC = () => {
               {/* Modal Header */}
               <div className="relative">
                 <img
-                  src={getLocalizedText(selectedPhoto, 'image_url', language)}
+                  src={selectedPhoto.japanese_image_url && language === 'ja' ? selectedPhoto.japanese_image_url : selectedPhoto.image_url}
                   alt={getLocalizedText(selectedPhoto, 'title', language)}
                   className="w-full h-64 sm:h-96 object-cover rounded-t-2xl"
                 />
@@ -382,7 +382,7 @@ const Gallery: React.FC = () => {
                   </div>
                   <div className="flex items-center space-x-4">
                     <a
-                      href={getLocalizedText(selectedPhoto, 'image_url', language)}
+                      href={selectedPhoto.japanese_image_url && language === 'ja' ? selectedPhoto.japanese_image_url : selectedPhoto.image_url}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center text-ocean-600 hover:text-ocean-700 transition-colors duration-200"

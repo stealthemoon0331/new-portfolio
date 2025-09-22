@@ -1,5 +1,5 @@
 import React, { createContext, useContext, ReactNode } from 'react'
-import { LanguageContextType, Language } from '../types/language'
+import { LanguageContextType } from '../types/language'
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined)
 

@@ -4,13 +4,7 @@ import { loadPortfolioData, getLocalizedText, getLocalizedArray } from '../utils
 import { 
   Github, 
   Linkedin, 
-  Twitter, 
-  Instagram, 
-  Mail, 
-  Phone, 
-  MapPin, 
   ArrowUp,
-  Globe,
   Heart
 } from 'lucide-react'
 
@@ -33,12 +27,6 @@ const Footer: React.FC = () => {
     }
   }
 
-  const socialIcons = {
-    github: Github,
-    linkedin: Linkedin,
-    twitter: Twitter,
-    instagram: Instagram,
-  }
 
   return (
     <footer className="bg-gray-900 text-white">
